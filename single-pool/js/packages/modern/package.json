@@ -11,7 +11,7 @@
   },
   "scripts": {
     "clean": "rm -fr dist/*",
-    "build": "tsc -p tsconfig.json && tsc -p tsconfig-cjs.json && ./ts-fixup.sh",
+    "build": "node init && tsc -p tsconfig.json && tsc -p tsconfig-cjs.json && ./ts-fixup.sh",
     "lint": "eslint --max-warnings 0 .",
     "lint:fix": "eslint . --fix"
   },
