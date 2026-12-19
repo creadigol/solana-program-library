@@ -13,8 +13,8 @@
     "token-swap/js"
   ],
   "scripts": {
-    "build": "node init && turbo run build",
-    "build:program": "node init && turbo run build:program",
+    "build": "turbo run build",
+    "build:program": "turbo run build:program",
     "clean": "turbo run clean",
     "lint": "turbo run lint",
     "lint:fix": "turbo run lint:fix",

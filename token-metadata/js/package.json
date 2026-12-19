@@ -28,7 +28,7 @@
     "import": "./lib/esm/index.js"
   },
   "scripts": {
-    "build": "node init && tsc --build --verbose tsconfig.all.json",
+    "build": "tsc --build --verbose tsconfig.all.json",
     "clean": "shx rm -rf lib **/*.tsbuildinfo || true",
     "deploy": "npm run deploy:docs",
     "deploy:docs": "npm run docs && gh-pages --dest token-metadata/js --dist docs --dotfiles",
