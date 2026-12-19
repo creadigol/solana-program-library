@@ -24,7 +24,7 @@
   "scripts": {
     "clean": "rm -rf lib/*",
     "clean:docs": "rm -rf docs/*",
-    "build": "node init && tsc && rollup --configPlugin @rollup/plugin-typescript -c && rm lib/rollup.config.d.ts",
+    "build": "tsc && rollup --configPlugin @rollup/plugin-typescript -c && rm lib/rollup.config.d.ts",
     "deploy": "npm docs && gh-pages -d docs -e token-lending",
     "docs": "typedoc",
     "lint": "eslint . --ext .ts --max-warnings 0 && prettier --check '**/*.{ts,js,json}'",
